@@ -3,7 +3,7 @@
 
 data/offers.json es la base maestra local (scrapers + validator la escriben) y ya
 no se commitea: pasó los 50 MB y la página la bajaba entera en cada visita
-(pedido de Bruno del 2026-10-16, msgs 9433/9434). Este script genera lo que sí
+(pedido del dueño, 2026-10-16). Este script genera lo que sí
 se publica:
 
   data/offers/<CC>.json           activas del país, con una sola imagen
